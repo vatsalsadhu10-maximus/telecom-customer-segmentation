@@ -126,6 +126,71 @@ completed by other members of the project team.
 - Business Intelligence
 - Technical Documentation
 - Cross-functional Collaboration
+---
+
+## 12. Analytical Visualisations
+
+### 12.1 Historical Customer Churn by Segment
+
+![Historical Customer Churn](Stage3_Churn_by_Segment.png)
+
+**Key Insight:** Cluster 2 recorded the highest
+historical churn rate of 48.60%, making it the
+highest-priority segment for retention analysis.
+
+---
+
+### 12.2 ANN Model Performance
+
+![ANN Confusion Matrix](Stage3_ANN_Confusion_Matrix.png)
+
+**Key Insight:** The ANN correctly identified 286
+of 374 actual churners, achieving a recall of 76.47%.
+However, 317 false positives highlight the importance
+of balancing retention costs with prediction accuracy.
+
+---
+
+### 12.3 Actual vs Predicted Churn by Segment
+
+![Actual vs Predicted Churn](Stage3_Actual_vs_Predicted_Churn.png)
+
+**Key Insight:** The ANN identifies Cluster 2 as the
+highest-risk segment but classifies 87.7% of its
+test records as churners, compared with an actual
+churn rate of 49.9%.
+
+---
+
+### 12.4 Key Customer Churn Drivers
+
+![Churn Driver Importance](Stage3_Churn_Driver_Importance.png)
+
+**Key Insight:** Customer tenure and monthly charges
+are the strongest predictive factors in the ANN model.
+These findings support investigating early customer
+engagement and affordable service plans.
+
+Predictive importance does not establish causation.
+
+---
+
+## 13. Project Conclusion
+
+This project demonstrates how customer segmentation
+and predictive modelling can be integrated to support
+data-driven business decisions.
+
+The analysis highlights the importance of evaluating
+model performance beyond accuracy, understanding
+customer behaviour and translating analytical
+findings into practical retention opportunities.
+
+---
+
+**Author:** Vatsal Sadhu  
+**Role:** Data Analyst  
+**Project:** ACS Work Integrated Learning (WIL)
 
 ---
 
