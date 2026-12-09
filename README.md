@@ -1,6 +1,16 @@
-# Telecommunications Customer Segmentation — K-means Clustering
+# Telecommunications Customer Segmentation & Predictive Churn Analysis
 
-**Portfolio project | Python • Pandas • Scikit-learn • Matplotlib**
+**Portfolio Project | Python • Pandas • Scikit-learn • K-Means • ANN • Power BI • Predictive Analytics**
+## Project Journey
+
+| Stage | Analysis | Status |
+|---|---|---|
+| Stage 2 | Customer Segmentation and K-Means Clustering | Completed |
+| Stage 3 | ANN Evaluation and Predictive Churn Analysis | Completed |
+
+[Explore Stage 3 – Predictive Analytics & Visualisations](Stage_3_Predictive_Analysis/README.md)
+
+---
 
 ## Business objective
 Segment telecommunications customers by their characteristics, understand differences between segments, and compare observed churn rates to suggest targeted retention strategies. **Clustering is unsupervised**: the churn label is excluded from the clustering features and only used afterward for evaluation.
@@ -95,7 +105,89 @@ Use `cluster_profiles.csv` and `categorical_profiles.csv` to name the segments a
 - Segment churn comparisons are descriptive, not predictive-model validation.
 
 ## Privacy
-Do **not** publish customer-level raw or enriched data if it contains private information or is subject to internship confidentiality rules. `data/` and `outputs/customer_clusters.csv` are ignored by Git. Ask your project supervisor before sharing source data or customer-level output.
+Do **not** publish customer-level raw or enriched data if it contains private information or is subject to internship confidentiality rules. `data/` and `outputs/customer_clusters.csv` are ignored by Git. Ask yourproject supervisor before sharing source data or customer-level output.
 
 ## Author
 Vatsal Sadhu — Customer Churn Analytics portfolio project.
+---
+
+## Stage 3 – Predictive Customer Churn Analysis
+
+Stage 3 extends the original K-Means segmentation
+by integrating Artificial Neural Network (ANN)
+predictions to support customer retention strategies.
+
+### Key Analytical Results
+
+| Metric | Result |
+|---|---:|
+| Customer records analysed | 7,043 |
+| Customer segments | 4 |
+| ANN test records evaluated | 1,409 |
+| Accuracy | 71.26% |
+| Recall | 76.47% |
+| Precision | 47.43% |
+| ROC-AUC | 0.8082 |
+| Correctly identified churners | 286 |
+
+### Actual vs Predicted Churn by Customer Segment
+
+![Predictive Churn Analysis](Stage_3_Predictive_Analysis/Stage3_Actual_vs_Predicted_Churn.png)
+
+**Business Insight:** Cluster 2 represents the highest
+retention priority, although the ANN substantially
+overpredicts churn within this segment.
+
+### Key Customer Churn Drivers
+
+![Churn Driver Analysis](Stage_3_Predictive_Analysis/Stage3_Churn_Driver_Importance.png)
+
+**Business Insight:** Customer tenure and monthly charges
+are the strongest predictive factors, supporting further
+investigation of customer onboarding, pricing and retention.
+
+### My Individual Contribution
+
+- Reconstructed and validated customer segmentation.
+- Integrated K-Means clusters with ANN test predictions.
+- Evaluated predictive model performance.
+- Identified high-risk customer segments.
+- Ranked churn and retention factors.
+- Developed analytical visualisations and business insights.
+
+ANN development and data engineering were completed
+by other members of the project team.
+
+### Analytical Limitations
+
+Predictive importance does not establish causation.
+Shared feature patterns across training and testing
+data may affect model performance estimates.
+
+[View Complete Stage 3 Analysis](Stage_3_Predictive_Analysis/README.md)
+
+---
+
+## Technical Skills Demonstrated
+
+- Python, Pandas and NumPy
+- K-Means Clustering and PCA
+- Predictive Model Evaluation
+- ANN Interpretation
+- Feature Importance Analysis
+- Power BI Dashboard Development
+- Data Validation and Visualisation
+- Business Analysis and Reporting
+- Cross-functional Collaboration
+
+---
+
+## About the Author
+
+**Vatsal Sadhu**
+
+Master of Business Analytics
+
+Data Analytics | Business Analysis | IT
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/vatsalsadhu/)
